@@ -1,0 +1,13 @@
+[Unit]
+Description=Main Server Application
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/Code/Pi4/Server/mainv3.py
+User=root
+WorkingDirectory=/opt/Code/Pi4/Server/
+Restart=always
+RestartSec=10
+RemainAfterExit=no
+
+[Install]
+WantedBy=multi-user.target
